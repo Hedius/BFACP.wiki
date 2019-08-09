@@ -27,7 +27,7 @@ We will change the encryption cipher for cookies and RCON passwords! Therefore:
 - Plesk: `/opt/plesk/php/7.3/bin/php /usr/lib/plesk-9.0/composer.phar require tomgrohl/laravel4-php71-encrypter`
 - else `composer require tomgrohl/laravel4-php71-encrypter`
 ### If you do not have CLI access:
-- Replace the vendor folder of your installation with an updated one: [vendor_7_3.zip](https://github.com/Hedius/BFACP/releases/tag/v.2.0.4)
+- Replace the vendor folder of your installation with an updated one: [vendor_7_3.zip](https://github.com/Hedius/BFACP/releases/tag/v2.0.3.1)
 
 
 ## 4. Bypass compact() and count() warnings
